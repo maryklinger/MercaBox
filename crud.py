@@ -2,11 +2,13 @@ from getpass import getpass
 from pymongo import MongoClient
 from datetime import datetime
 
-# Se pide la URI por consola para conectarnos a MongoDB Atlas sin dejar la clave escrita
+# Se pide la URI por consola para conectarnos a MongoDB Atlas sin dejar  la clave escrita en el código
 uri = getpass("Ingresa tu URI de MongoDB Atlas: ")
+
+# Conectamos al clúster y entramos a la base de datos mercabox
 cliente = MongoClient(uri)
 
-# Apuntamos a la base de datos mercabox
+
 db = cliente["mercabox"]
 
 try:
